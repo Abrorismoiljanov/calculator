@@ -1,0 +1,15 @@
+.CalBody{
+    width: 540px;
+    height: 810px;
+    background-color: #2C2A2E;
+    border-radius: 25px;
+    text-align: center;
+    display: grid;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+}

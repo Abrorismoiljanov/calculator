@@ -1,0 +1,16 @@
+.ButtonLabel{
+    width: 500px;
+    height: 600px;
+    border-radius: 15px;
+    background-color: #4C5C68;
+    box-shadow: 3px 3px 3px 3px black;
+}
+.numbers{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-left: 0px;
+    margin-top: 10px;
+    width: 500px;
+}
